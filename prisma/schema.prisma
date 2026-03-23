@@ -76,3 +76,8 @@ model Verification {
   @@map("verification")
   @@index([identifier])
 }
+model Workflow{
+  id String @id @default(cuid()) 
+  // collision-resistant Unique identifier
+  name String
+}
